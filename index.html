@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguvu ya Ukiri — The Power of Confession | Huruma Gadi</title>
+<meta name="description" content="Nguvu ya Ukiri (The Power of Confession) is a daily confession app by Bible teacher Huruma Gadi: a 365-day daily journey, specialized journeys, 364 confession cards, Psalms and a prayer library.">
+<meta name="theme-color" content="#111725">
+<meta property="og:title" content="Nguvu ya Ukiri — The Power of Confession">
+<meta property="og:description" content="The Word in my heart. A transformed life. A daily confession app by Huruma Gadi.">
+<meta property="og:image" content="https://hurumagadi.com/img/screen-1.jpg">
+<link rel="icon" href="./img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <img src="./img/logo.png" alt="" width="44" height="42">
+      <span><b>NGUVU YA UKIRI</b><small>POWER OF CONFESSION</small></span>
+    </a>
+    <nav class="top" aria-label="Main menu">
+      <a href="#journey">Daily Journey</a>
+      <a href="#libraries">Libraries</a>
+      <a href="#why">Why confession</a>
+      <a href="#support">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= CINEMATIC HERO ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="scene" aria-hidden="true">
+      <div class="halo"></div>
+      <div class="rays"></div>
+      <div class="sun"></div>
+      <svg class="hills" viewBox="0 0 1440 400" preserveAspectRatio="none">
+        <path fill="#3B2A2C" opacity=".55" d="M0 230 C160 170 300 150 470 190 C620 225 720 150 880 140 C1040 130 1160 200 1290 175 C1360 162 1410 150 1440 145 L1440 400 L0 400Z"/>
+        <path fill="#22202C" d="M0 280 C140 240 260 220 420 255 C560 285 700 230 850 225 C1010 220 1110 270 1260 255 C1340 247 1400 235 1440 230 L1440 400 L0 400Z"/>
+        <path fill="#111725" d="M0 330 C180 300 330 300 480 320 C640 342 780 300 960 305 C1120 310 1260 345 1440 320 L1440 400 L0 400Z"/>
+      </svg>
+      <canvas id="embers"></canvas>
+      <div class="grain"></div>
+      <div class="vignette"></div>
+    </div>
+
+    <div class="wrap">
+      <div class="reveal">
+        <span class="pill"><i aria-hidden="true"></i>Coming soon to Google Play</span>
+        <h1 id="hero-title">NGUVU YA UKIRI</h1>
+        <p class="tag">POWER OF CONFESSION</p>
+        <p class="line">The Word in my heart · A transformed life</p>
+        <p class="shalom">Shalom!</p>
+        <p class="lead">Let the Word fill your heart and shape your confession. A daily journey, focused journeys, confession cards, Psalms and prayer — in one app.</p>
+        <div class="cta">
+          <a class="btn" href="#journey">Explore the app
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn-ghost" href="https://renew7days.subscribepage.io">Free 7-day challenge</a>
+        </div>
+        <p class="note-small">By Bible teacher Mwalimu Huruma Gadi · Created in Tanzania for believers worldwide.</p>
+      </div>
+
+      <div class="phone-col reveal">
+        <div class="phone">
+          <div class="screens" id="screens">
+            <img class="on" src="./img/screen-1.jpg" width="720" height="1456" alt="Nguvu ya Ukiri home screen: Shalom welcome and today's confession, The Word Became Flesh, day 1 of 365.">
+            <img src="./img/screen-2.jpg" width="720" height="1456" loading="lazy" alt="The Trinity cards, The Lord's Table, and Specialized Journeys: Financial Revolution and Healing, Health and Longevity.">
+            <img src="./img/screen-3.jpg" width="720" height="1456" loading="lazy" alt="Explore the Libraries — Confess, Worship and Pray — and Share and Participate: Testimony, Support the Ministry, My Progress.">
+          </div>
+          <div class="shine" aria-hidden="true"></div>
+        </div>
+        <div class="phone-dots" id="phone-dots" role="group" aria-label="App screens">
+          <button type="button" aria-label="Show screen 1" aria-current="true"></button>
+          <button type="button" aria-label="Show screen 2" aria-current="false"></button>
+          <button type="button" aria-label="Show screen 3" aria-current="false"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VERSE STRIP ================= -->
+  <div class="ticker">
+    <div class="wrap">
+      <div class="quote reveal">
+        <div class="verse" id="verse" aria-live="polite">
+          <span class="mark" aria-hidden="true">“</span>
+          <div>
+            <blockquote><span id="verse-text">For as he thinks in his heart, so is he.</span><cite id="verse-ref">Proverbs 23:7 (NKJV)</cite></blockquote>
+            <div class="dots" id="verse-dots" role="group" aria-label="Choose a verse"></div>
+          </div>
+        </div>
+        <div class="motto">Same Word<br>Same confession<br>A brighter tomorrow</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= DAILY JOURNEY ================= -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">The Daily Journey</p>
+        <h2 id="journey-title">365 days in God’s Word</h2>
+        <p class="intro">Each day opens a new confession, with its Scripture references, so you can walk through the year one lesson at a time.</p>
+      </div>
+
+      <div class="journey reveal">
+        <div class="photo" aria-hidden="true"></div>
+        <div class="body">
+          <span class="badge">TODAY’S CONFESSION</span>
+          <p class="meta">Year 1 · Foundation</p>
+          <p class="kind">Christ Meditation</p>
+          <h3>The Word Became Flesh</h3>
+          <p class="refs">Primary references: John 1:1–14</p>
+        </div>
+        <div class="foot">
+          <div class="stat-inline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>
+            <span><b>365-DAY JOURNEY</b><span>One lesson a day, at your own pace</span></span>
+          </div>
+          <div class="stat-inline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 1.5 1.2 2.5 2.4 3 4 .5-2 .5-4 0-7z"/></svg>
+            <span><b>DAY STREAK</b><span>Build a daily habit of confession</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat gcard reveal"><b data-count="365">365</b><span>Days in the Daily Journey</span></div>
+        <div class="stat gcard reveal"><b data-count="364">364</b><span>Scripture-based confession cards</span></div>
+        <div class="stat gcard reveal"><b data-count="91">91</b><span>Days of practice in each Specialized Journey</span></div>
+        <div class="stat gcard reveal"><b data-count="13">13</b><span>Kinds of prayer, taught and guided</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SPECIALIZED JOURNEYS ================= -->
+  <section aria-labelledby="spec-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="spec-head reveal">
+        <p class="eyebrow">Focused daily practice</p>
+        <h3 id="spec-title">Specialized Journeys</h3>
+        <p>Choose an area to focus on. Every journey includes 91 days of practice and 52 Short Confessions.</p>
+      </div>
+      <div class="spec-grid">
+        <div class="spec gcard reveal"><h4>Financial Revolution</h4><p>Provision, work and stewardship</p></div>
+        <div class="spec gcard reveal"><h4>Healing, Health &amp; Longevity</h4><p>Scripture for health and long life</p></div>
+        <div class="spec gcard more reveal"><h4>More journeys inside the app →</h4><p>Browse all journeys and choose the one you need now.</p></div>
+      </div>
+
+      <div class="table-card gcard reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h6v4a3 3 0 0 1-6 0z"/><path d="M9 10v8M6.5 21h5"/><path d="M13.5 14c0-1.7 1.5-3 4-3s4 1.3 4 3v3h-8z"/><path d="M15.5 14h0M17.5 14h0M19.5 14h0"/></svg>
+        <div>
+          <h4>The Lord’s Table</h4>
+          <p>Partake of Holy Communion with the full prayer or the short guide.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LIBRARIES ================= -->
+  <section id="libraries" aria-labelledby="lib-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Explore the Libraries</p>
+        <h2 id="lib-title">Confess. Worship. Pray.</h2>
+      </div>
+      <div class="libs">
+        <article class="lib a reveal">
+          <div class="top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5c3-1.5 6.5-1.5 10 1 3.5-2.5 7-2.5 10-1v14c-3-1.5-6.5-1.5-10 1-3.5-2.5-7-2.5-10-1z"/><path d="M12 6v14M5 9h4M5 12h4M15 9h4M15 12h4"/></svg>
+            <span><b>CONFESS</b><small>Library A</small></span>
+          </div>
+          <p class="what">Confession &amp; Meditation</p>
+          <p class="desc">364 Scripture-based cards in seven decks, each for an area of growth.</p>
+          <p class="strap">Renew your mind · Declare His truth</p>
+        </article>
+        <article class="lib b reveal">
+          <div class="top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3c0 6 2 12 7 17"/><path d="M6 3c5 0 11 2 13 5-3 2-4 6-6 12"/><path d="M9 6v9M12 7v9M15 8.5v6"/></svg>
+            <span><b>WORSHIP</b><small>Library B</small></span>
+          </div>
+          <p class="what">Psalms &amp; Psalmic Confessions</p>
+          <p class="desc">Pray, praise, worship and meditate, with Psalms grounded in New Creation realities.</p>
+          <p class="strap">A song for every season</p>
+        </article>
+        <article class="lib c reveal">
+          <div class="top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3L7 12v6l4 3"/><path d="M13 3l4 9v6l-4 3"/><path d="M11 3v18M13 3v18"/></svg>
+            <span><b>PRAY</b><small>Library C</small></span>
+          </div>
+          <p class="what">Biblical Prayer Guide &amp; Prayer Library</p>
+          <p class="desc">Scripture-shaped prayers for life and ministry, with teaching on 13 kinds of prayer.</p>
+          <p class="strap">Bring every matter to God</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOMAINS ================= -->
+  <section aria-labelledby="dom-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Confessions by domain</p>
+        <h2 id="dom-title">Speak God’s Word over every area of life</h2>
+      </div>
+      <div class="domains">
+        <div class="domain d1 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18M4 18l-1-10 5 4 4-6 4 6 5-4-1 10"/></svg><span>Christ Meditation</span></div>
+        <div class="domain d2 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l7-7"/></svg><span>New Creation</span></div>
+        <div class="domain d3 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Union with Christ</span></div>
+        <div class="domain d4 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M6 8h12"/></svg><span>Healing, Health &amp; Longevity</span></div>
+        <div class="domain d5 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>Covenant Living</span></div>
+        <div class="domain d6 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8c4-1 6 1 9 4 2-3 5-5 9-5-1 4-3 7-7 8l-2 4-2-4C6 14 4 11 3 8z"/></svg><span>Holy Spirit</span></div>
+        <div class="domain d7 reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V12M10 20V8M15 20V10M20 20V4"/></svg><span>Kingdom Dominion &amp; Finance</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SHARE & PARTICIPATE ================= -->
+  <section aria-labelledby="part-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Share &amp; Participate</p>
+        <h2 id="part-title">Walk it out together</h2>
+      </div>
+      <div class="part">
+        <div class="gcard reveal">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3"/><circle cx="5" cy="10" r="2"/><circle cx="19" cy="10" r="2"/><path d="M6 20a6 6 0 0 1 12 0M1.5 18a4 4 0 0 1 5-3M22.5 18a4 4 0 0 0-5-3"/></svg><h4>Testimony</h4></div>
+          <p>Share a testimony or praise report.</p>
+        </div>
+        <div class="gcard reveal">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14h4l4 2h4a2 2 0 0 0 0-4h-3"/><path d="M7 14v6H3v-6"/><path d="M15 9.5c-1.2-1.4-4-1.6-4 .6 0 1.8 3 3.4 4 3.9 1-.5 4-2.1 4-3.9 0-2.2-2.8-2-4-.6z"/></svg><h4>Support the Ministry</h4></div>
+          <p>View ways to support the work of the ministry.</p>
+        </div>
+        <div class="gcard reveal">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><h4>My Progress</h4></div>
+          <p>See your Daily Journey progress.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY ================= -->
+  <section class="why" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <blockquote class="big reveal">“For with the heart one believes unto righteousness, and with the mouth confession is made unto salvation.”<cite>Romans 10:10 (NKJV)</cite></blockquote>
+      <div class="reveal">
+        <p class="eyebrow">Why confession?</p>
+        <h2 id="why-title">Agreeing with what God has said</h2>
+        <p>Confession is not trying to create reality by our own power. It is agreeing out loud with what God has already said in His Word — so that what we believe in our hearts and what we say with our mouths come together.</p>
+        <p>Lasting change comes from a renewed mind and a believing heart. Nguvu ya Ukiri helps you practise both, a little every day.</p>
+        <p style="color:var(--gold);font-weight:600;margin-bottom:0">Renewing the Mind and Heart, God’s Way.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SUPPORT ================= -->
+  <section id="support" aria-labelledby="support-title">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="eyebrow">Support</p>
+        <h2 id="support-title">We’re here to help</h2>
+      </div>
+      <div class="support">
+        <a class="card gcard reveal" href="mailto:mwalimu@hurumagadi.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <span><b>Email</b><span>mwalimu@hurumagadi.com</span></span>
+        </a>
+        <a class="card gcard reveal" href="https://wa.me/255764500242">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <span><b>WhatsApp and calls</b><span>+255 764 500 242</span></span>
+        </a>
+        <a class="card gcard reveal" href="./ukiri/privacy/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+          <span><b>Privacy Policy</b><span>How the app handles your information</span></span>
+        </a>
+      </div>
+
+      <div class="challenge reveal">
+        <div>
+          <h3>Renew Your Mind and Heart in 7 Days</h3>
+          <p>A free email challenge: a short teaching, a daily practice and a Scripture confession each day.</p>
+        </div>
+        <a class="btn" href="https://renew7days.subscribepage.io">Start free</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Huruma Gadi · Created in Tanzania for believers worldwide.</span>
+    <span class="motto-line">Same Word · Same confession · A brighter tomorrow</span>
+  </div>
+</footer>
+
+<script src="./app.js" defer></script>
+</body>
+</html>
